@@ -1,0 +1,152 @@
+Microsoft Windows [Version 10.0.26300.9974]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\venga>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::8fa3:69b1:eef0:54ac%9
+   IPv4 Address. . . . . . . . . . . : 172.19.31.63
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+C:\Users\venga>ipconfig/all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Pandu
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : DE-56-7B-BA-8B-5B
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : D2-56-7B-BA-8B-5B
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : DC-56-7B-BA-8B-5B
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::8fa3:69b1:eef0:54ac%9(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.31.63(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 18 December 2026 09:59:26
+   Lease Expires . . . . . . . . . . : 18 December 2026 10:44:39
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 131880571
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-EE-BB-A7-0C-37-96-6B-CE-DE
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\venga>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\venga>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\venga>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=223ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=478ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=478ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=267ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 223ms, Maximum = 478ms, Average = 361ms
+
+C:\Users\venga>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1017::65
+          2404:6800:4000:1017::8a
+          2404:6800:4000:1017::66
+          2404:6800:4000:1017::8b
+          192.178.193.102
+          192.178.193.113
+          192.178.193.101
+          192.178.193.138
+          192.178.193.100
+          192.178.193.139
+
+
+C:\Users\venga>tracert google.com
+
+Tracing route to google.com [192.178.193.102]
+over a maximum of 30 hops:
+
+  1     9 ms    21 ms    18 ms  172.19.0.1
+  2    29 ms    52 ms    16 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3    61 ms   576 ms   340 ms  198.18.54.12
+  4     *        *        *     Request timed out.
+  5     *        *        *     Request timed out.
+  6   387 ms    82 ms   391 ms  198.18.161.97
+  7    44 ms    70 ms   143 ms  198.19.76.6
+  8   222 ms    88 ms   149 ms  192.178.69.242
+  9   311 ms    84 ms    90 ms  ly-in-f102.1e100.net [192.178.193.102]
+
+Trace complete.
+
+C:\Users\venga>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+DC-56-7B-BA-8B-5B   \Device\Tcpip_{6EAF8D96-86F8-4B6B-8A5A-04E1A446DF71}
+
+C:\Users\venga>
